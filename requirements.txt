@@ -1,0 +1,6 @@
+# Direct third-party dependencies imported by core_modeling_reference.py
+# Versions are taken from the installed-version column in the supplied screenshots.
+
+numpy==2.4.1
+scikit-learn==1.8.0
+tabicl==2.2.0
